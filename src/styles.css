@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  font-family: "Playfair Display", Georgia, serif;
+  background: #e9e3d3;
+  color: #80621f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  background: radial-gradient(ellipse at 50% 40%, #f6f1e4 0, #e9e3d3 72%);
+}
+
+.invitation {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.5), transparent 38%),
+    linear-gradient(145deg, #f8f2df, #f2e9ce 72%, #f7f0dc);
+  box-shadow: 0 25px 55px rgba(72, 57, 31, 0.2), 0 4px 11px rgba(72, 57, 31, 0.11);
+}
+
+.invitation::before {
+  position: absolute;
+  z-index: -1;
+  inset: 12px;
+  border: 1px solid rgba(188, 157, 85, 0.3);
+  content: "";
+  pointer-events: none;
+}
+
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(138, 106, 49, 0.13) 0.55px, transparent 0.8px),
+    radial-gradient(rgba(255, 255, 255, 0.6) 0.7px, transparent 1px);
+  background-position: 0 0, 9px 13px;
+  background-size: 15px 15px, 19px 19px;
+}
+
+.ribbon {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.24), transparent 22%, rgba(139, 104, 35, 0.13) 83%, rgba(255, 255, 255, 0.3)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.12) 0 2px, transparent 2px 6px),
+    linear-gradient(90deg, #c8ad65, #ebdda8 46%, #c3a65c);
+  box-shadow: 2px 4px 8px rgba(96, 73, 28, 0.15);
+}
+
+.photo-frame {
+  background:
+    radial-gradient(circle at 11px 11px, #d6bd78 0 10px, transparent 10.7px) 0 0 / 22px 22px,
+    linear-gradient(135deg, #f5e8b6, #c7a75d 52%, #efe1ac);
+  filter: drop-shadow(0 8px 6px rgba(77, 59, 27, 0.24));
+  border: 2px solid #d6bd78 !important;
+  border-radius: 8px;
+}
+
+.photo-frame::before {
+  position: absolute;
+  inset: 6px;
+  content: "";
+  pointer-events: none;
+}
+
+.wedding-paper {
+  font-family: "Noto Serif Myanmar", "Myanmar Text", serif;
+}
+
+.wedding-details-enter {
+  animation: invitation-arrive 2.4s cubic-bezier(0.22, 1, 0.36, 1) 1.2s both;
+}
+
+.rose-rain {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.falling-rose {
+  position: absolute;
+  top: -50px;
+  opacity: 0;
+  animation: rose-fall linear both;
+}
+
+@keyframes invitation-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(-30vh);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rose-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(0) rotate(0deg);
+  }
+  10% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(calc(100vh + 60px)) rotate(300deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wedding-details-enter {
+    animation: none;
+  }
+
+  .rose-rain {
+    display: none;
+  }
+}
+
+@media (max-height: 620px) {
+  .invitation-content {
+    padding-top: 34px;
+    padding-bottom: 27px;
+  }
+
+  .photo-frame {
+    max-width: 270px;
+    padding: 11px;
+  }
+
+  .monogram {
+    margin-top: 12px;
+  }
+}
