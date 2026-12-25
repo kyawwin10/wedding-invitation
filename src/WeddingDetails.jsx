@@ -134,7 +134,7 @@ export default function WeddingDetails({ headingRef, onBack }) {
               အစီအစဥ်
             </div>
 
-            <div className="relative mx-auto max-w-[460px]">
+            <div className="relative my-12 mx-auto max-w-[460px]">
               <dl className="relative z-10 w-full space-y-5 text-left text-[13px] leading-[1.9] min-[481px]:w-[72%] min-[481px]:space-y-6 min-[481px]:text-sm min-[481px]:leading-[2.1] sm:text-base">
                 <div>
                   <dt className="grid min-h-8 grid-cols-[1.75rem_minmax(0,1fr)] items-center gap-x-2 font-bold leading-[1.6]">
