@@ -1,3 +1,5 @@
+import kpayQr from "../img/kpay-qr.png";
+
 function Corner({ className }) {
   return (
     <svg
@@ -13,17 +15,6 @@ function Corner({ className }) {
       <circle cx="32" cy="49" r="5" />
       <path d="M56 23c7-8 18-11 27-9-5 8-14 12-27 9ZM60 24c8 2 14 8 17 15-9 0-15-5-17-15ZM13 74c-7 8-9 18-7 27 8-5 10-14 7-27ZM14 69c5 8 11 12 19 13 0-8-7-13-19-13Z" />
       <path d="M76 20c14 0 22 4 25 10M8 87c1 10 4 17 10 21" />
-    </svg>
-  );
-}
-
-function CoupleSilhouette() {
-  return (
-    <svg className="w-full" viewBox="0 0 250 270" fill="#b9b9b9" aria-hidden="true">
-      <path d="M163 43c-3-16 6-30 20-30 14 0 21 12 19 26l-5 17 12 9c16 5 24 17 24 37l-4 61-5 76c-1 8-7 11-15 9l-10-2-4-72-9 73h-21l-3-83-8-49-12-7 4-24 20-19 2-10c-4-4-6-8-5-12Z" />
-      <path d="M95 92c-8-13-6-28 4-35 12-9 27-2 30 12 2 7 0 14-3 20l5 8c14 6 22 21 19 39l-9 36c9 20 16 42 13 69-15 8-42 14-76 16-28 2-56-1-76-5 29-5 50-16 65-31 16-17 23-38 27-55l-8-29c-4-16-3-28 7-37l5-8Z" />
-      <path d="M118 109c14 1 23-4 33-16l7 8c-9 17-22 25-37 25ZM169 93c-10 9-21 17-35 22l-5-9c11-8 20-17 27-28Z" />
-      <path d="M92 186c-17 32-46 50-82 60 41-4 74-15 94-36Z" fill="#f8f8f8" opacity=".7" />
     </svg>
   );
 }
@@ -143,10 +134,7 @@ export default function WeddingDetails({ headingRef, onBack }) {
               အစီအစဥ်
             </div>
 
-            <div className="relative mx-auto max-w-[460px] pb-20 sm:pb-24">
-              <div className="pointer-events-none absolute right-[-35px] bottom-[-20px] w-[53%] max-w-[230px] opacity-70 sm:right-[-5px]" aria-hidden="true">
-                <CoupleSilhouette />
-              </div>
+            <div className="relative mx-auto max-w-[460px]">
               <dl className="relative z-10 w-full space-y-5 text-left text-[13px] leading-[1.9] min-[481px]:w-[72%] min-[481px]:space-y-6 min-[481px]:text-sm min-[481px]:leading-[2.1] sm:text-base">
                 <div>
                   <dt className="grid min-h-8 grid-cols-[1.75rem_minmax(0,1fr)] items-center gap-x-2 font-bold leading-[1.6]">
@@ -208,6 +196,16 @@ export default function WeddingDetails({ headingRef, onBack }) {
                   </dd>
                 </div>
               </dl>
+            </div>
+            <h3 className="font-bold mt-4">KBZPay QR Code</h3>
+            <div className="mx-auto my-2 h-[200px] w-[200px] overflow-hidden rounded-xl border border-[#b08d2e] bg-[#80621f]">
+              <img
+                className="block h-full w-full object-contain mix-blend-screen"
+                src={kpayQr}
+                alt="KBZPay payment QR code"
+                width="200"
+                height="200"
+              />
             </div>
           </div>
         </div>
