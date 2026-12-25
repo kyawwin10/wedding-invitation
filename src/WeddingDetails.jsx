@@ -198,7 +198,7 @@ export default function WeddingDetails({ headingRef, onBack }) {
               </dl>
             </div>
             <h3 className="font-bold mt-4">KBZPay QR Code</h3>
-            <div className="mx-auto my-2 h-[200px] w-[200px] overflow-hidden rounded-xl border border-[#b08d2e] bg-[#80621f]">
+            <div className="mx-auto h-[200px] w-[200px] overflow-hidden rounded-xl border border-[#b08d2e] bg-[#80621f]">
               <img
                 className="block h-full w-full object-contain mix-blend-screen"
                 src={kpayQr}
